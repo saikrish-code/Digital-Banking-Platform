@@ -1,6 +1,6 @@
-# Apex Bank - Digital Banking Platform (Neobank)
+# Digital Banking Platform 
 
-Apex Bank is a comprehensive, production-ready, cloud-native Digital Banking Platform built from scratch. It features a Next.js 14 client application and a Java Spring Boot microservices backend coordinating multi-currency transactions, card control systems, real-time WebSocket alerts, and an AI-driven personal financial advisor.
+A comprehensive, production-ready, cloud-native Digital Banking Platform built from scratch. It features a Next.js 14 client application and a Java Spring Boot microservices backend coordinating multi-currency transactions, card control systems, real-time WebSocket alerts, and an AI-driven personal financial advisor.
 
 ---
 
